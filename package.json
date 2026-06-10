@@ -1,0 +1,39 @@
+{
+  "name": "sp-api-node-starter",
+  "version": "1.0.0",
+  "description": "Production-ready Amazon SP-API client in TypeScript — auth, rate limiting, retry, typed methods.",
+  "type": "module",
+  "main": "dist/client/spApiClient.js",
+  "types": "dist/client/spApiClient.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "example:orders": "node --env-file=.env dist/examples/getOrders.js",
+    "prebuild": "rm -rf dist"
+  },
+  "keywords": [
+    "amazon",
+    "sp-api",
+    "selling-partner-api",
+    "marketplace",
+    "typescript",
+    "node"
+  ],
+  "author": "Shubham Kansal <shubham@shubhamkansal.com> (https://shubhamkansal.com)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shubhamkansal/sp-api-node-starter.git"
+  },
+  "homepage": "https://shubhamkansal.com/blog/amazon-sp-api-marketplace-automation",
+  "dependencies": {
+    "undici": "^6.19.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "typescript": "^5.5.0"
+  },
+  "engines": {
+    "node": ">=20.6.0"
+  }
+}
